@@ -1,0 +1,5 @@
+smtp_server: "smtp.gmail.com"
+smtp_port: 587
+email_user: "swarooparuttala@gmail.com"
+email_pass: "fvez lnwh enzd aiuu"
+alert_recipient: "srupaists20@gmail.com"
